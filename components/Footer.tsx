@@ -75,6 +75,7 @@ const Footer: React.FC = () => {
         </div>
         <div className="flex flex-row flex-wrap items-center justify-center gap-x-4 gap-y-2 py-2">
           <span>Inter-oner ®2023</span>
+          {/* eslint-disable-next-line react/jsx-no-target-blank */}
           <a
             href="https://anotherdevstudio.com/"
             target="_blank"
