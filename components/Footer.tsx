@@ -73,8 +73,18 @@ const Footer: React.FC = () => {
             <DynamicMap />
           </div>
         </div>
-        <div className="flex flex-row items-center justify-center gap-4 py-2">
+        <div className="flex flex-row flex-wrap items-center justify-center gap-x-4 gap-y-2 py-2">
           <span>Inter-oner ®2023</span>
+          <a
+            href="https://anotherdevstudio.com/"
+            target="_blank"
+            rel="noopener"
+            className="flex items-center gap-2 text-sm hover:underline"
+          >
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/anotherdevstudio.png" alt="" width={20} height={20} loading="lazy" />
+            Powered by anotherdevstudio
+          </a>
         </div>
       </div>
     </footer>
